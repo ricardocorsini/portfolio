@@ -7,3 +7,8 @@ __pycache__/
 .openai/
 .DS_Store
 *.tar.gz
+
+# Arquivos gerados por build.py
+/dist/cv/
+/dist/index.html
+/dist/en/index.html
